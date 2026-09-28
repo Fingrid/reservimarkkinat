@@ -1,7 +1,8 @@
 overrides:
+  '@xmldom/xmldom': 0.9.12
   lodash-es: 4.18.1
   postcss: 8.5.26
-  sharp: 0.35.3
+  sharp: 0.35.4
   zod: 4.3.6
 
 allowBuilds:
