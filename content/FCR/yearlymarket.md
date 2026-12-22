@@ -1,4 +1,9 @@
 # FCR Yearly Market
+
+> [!IMPORTANT]
+> 
+> **The FCR Yearly Market will be discontinued starting 1st of January 2027. It will only be possible to participate in the FCR Hourly Market from then on.
+
 In addition to the FCR hourly market, Fingrid procures FCR reserves from the yearly market. The below table describes the differences between hourly and yearly markets. Each FCR product - FCR-N, FCR-D up, and FCR-D down, have their own hourly and yearly markets. The technical requirements are the same between markets.
 
 | Attribute | Yearly market | Hourly market |
