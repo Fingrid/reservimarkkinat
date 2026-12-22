@@ -40,6 +40,8 @@ Aggregated or inclusive bids are a group of which that must all be activated whe
 ### Bid linking: Technical linking
 Technical links link bids between consecutive quarter-hours: When a technically linked bid is directly activated, the linked bid in the next quarter-hour will become unavailable.
 * Technical links are allowed on both simple and complex bids.
+* Only one technical link is allowed for each bid/complex bid group.
+* Every bid within a complex bid group must have the same technical link ID.
 * Technical links must be unique within the quarter-hour: One bid or complex bid group can use the same technical link ID within the same quarter-hour.
 ### Bid linking: Conditional linking
 Conditional links allow for more complex interactions between bids compared to technical linking. Depending on the exact condition, conditional bids may start as available or unavailable and change into the other state when the condition is met. For more details on conditional link conditions, see the Document Structure page.
